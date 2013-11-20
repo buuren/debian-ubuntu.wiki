@@ -1,5 +1,7 @@
 Must be logged on as root or user with root priveleges
 
-`root@debian:~$ vi /etc/hostname`
+`vi /etc/hostname`
 
-`root@debian:~$ vi /etc/hosts`
+`vi /etc/hosts`
+
+`/etc/init.d/hostname.sh start`
