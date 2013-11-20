@@ -1,3 +1,3 @@
-`hostname`
+`user@debian:~$ hostname`
 
-debian
+> debian
